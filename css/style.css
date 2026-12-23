@@ -1,0 +1,205 @@
+*{
+  margin: 0;  
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header {
+    display: block;
+    align-items: center;
+   background-color: green;
+   padding: 20px 0px 0px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    margin: 10px 30% 10px; 
+    padding: 8px 0 8px;
+}
+
+.btn{
+    padding: 4px 6px;
+    margin: 4px 6px;
+    color: white;
+}
+
+
+
+a {
+    text-decoration: none;
+}
+
+#header-title {
+    text-align: center;
+    color: white;
+}
+
+#header-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+.home-main div {
+    background: rgb(191, 236, 191);
+    border-left: 5px solid green;
+    margin: 50px 20% 10px;
+    padding: 10px 10px 10px ;
+
+}
+
+.home-main h1{
+    margin: 50px 20% 10px;
+}
+
+.hmt{
+    text-align: left;
+}
+
+/*  crop detials  */
+
+
+
+.crop-details-img {
+    width: 200px;
+    height: auto;
+}
+
+.crop-details-div{
+    border: 1px solid black;
+    margin-inline: 27%;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.cdmd{
+    display: flex;
+}
+
+.cdtd {
+    font-size: 24px;
+    padding-left: 10%;
+}
+
+.cd-main h2 {
+    text-align: center ;
+    margin: 16px 0 16px;
+}
+
+
+.cdt-title{
+    color: green;
+    font-weight: bold;
+}
+
+.cdt-b {
+    font-weight: bold;
+}
+
+footer div {
+    background-color: rgb(58, 58, 58);
+    padding: 30px 0 30px;
+}
+
+footer div h3 {
+    text-align: center;
+    color: white;
+    padding: 6px 0 0;
+}
+
+.fg-main{
+    margin: 20px 0 20px;
+}
+
+.yt-v-embed{
+    margin: 7% 15%;
+}
+
+
+.fg-main h1{
+    margin: 0 20%;
+}
+
+.fg-l-div{
+    margin: 20px 20%;
+    padding: 30px 10px 30px;
+    font-size: 20px;
+}
+
+.green-s-d {
+    background: rgb(191, 236, 191);
+    border-left: 5px solid green;
+    margin: 50px 20% 10px;
+    padding: 20px 10px 20px ;
+
+}
+/* pest */
+
+.nested-list-p{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pest-main{
+    margin: 30px 0 30px;
+}
+.pest-main h1{
+     margin: 0 20% 0;
+}
+
+.add-gap-gsd{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#footer-dt {
+    color: white;
+}
+/* contact */
+
+.c-main{
+    margin: 30px 0 30px;
+}
+
+.c-margin{
+    margin-left: 17%;
+    margin-bottom: 4px;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+.fi-box {
+    width: 65%;
+    height: 50px;
+    padding-left: 1%;
+}
+
+.fi-box-m {
+    height: 110px;
+}
+
+#submit-btn {
+    width: 66.5%;
+    height: 50px;
+    background-color: green;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
